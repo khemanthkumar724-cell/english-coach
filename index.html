@@ -1,0 +1,577 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b72">
+  <meta name="description" content="English Coach - Your personal English learning and communication academy.">
+  <title>English Coach | Learn. Speak. Grow.</title>
+
+  <style>
+    :root {
+      --navy: #173b72;
+      --blue: #2864c5;
+      --light-blue: #eaf2ff;
+      --background: #f5f7fb;
+      --white: #ffffff;
+      --text: #18243a;
+      --muted: #718096;
+      --border: #e7ebf2;
+      --green: #15966b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    button, select {
+      font: inherit;
+    }
+
+    .container {
+      width: min(100% - 32px, 1000px);
+      margin: auto;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      background: var(--navy);
+      color: white;
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      font-size: 22px;
+    }
+
+    .brand h1 {
+      font-size: 19px;
+      color: var(--navy);
+    }
+
+    .brand p {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .language-select {
+      max-width: 125px;
+      padding: 9px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: white;
+      color: var(--text);
+    }
+
+    main {
+      padding: 25px 0 45px;
+    }
+
+    .welcome {
+      background: linear-gradient(120deg, #173b72, #347bd5);
+      color: white;
+      border-radius: 20px;
+      padding: 25px 22px;
+      margin-bottom: 22px;
+    }
+
+    .welcome .eyebrow {
+      font-size: 12px;
+      opacity: .85;
+      margin-bottom: 7px;
+    }
+
+    .welcome h2 {
+      font-size: clamp(25px, 6vw, 34px);
+      margin-bottom: 8px;
+    }
+
+    .welcome p {
+      font-size: 14px;
+      max-width: 520px;
+      opacity: .93;
+    }
+
+    .primary-btn {
+      margin-top: 18px;
+      background: white;
+      color: var(--navy);
+      border: 0;
+      border-radius: 10px;
+      padding: 12px 18px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .section-title {
+      font-size: 19px;
+      margin: 25px 0 13px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .stat {
+      background: white;
+      padding: 15px 12px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 21px;
+      color: var(--navy);
+    }
+
+    .stat span {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .daily {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 17px;
+    }
+
+    .daily-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .daily h3 {
+      font-size: 16px;
+    }
+
+    .daily p {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 5px 0 13px;
+    }
+
+    .progress-track {
+      height: 9px;
+      border-radius: 20px;
+      background: #e9edf5;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      width: 0%;
+      height: 100%;
+      background: var(--green);
+      border-radius: 20px;
+      transition: width .3s;
+    }
+
+    .daily-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .small-btn {
+      border: 0;
+      border-radius: 8px;
+      background: var(--light-blue);
+      color: var(--blue);
+      padding: 8px 12px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .modules {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .module {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 16px 13px;
+      min-height: 135px;
+      text-align: left;
+      cursor: pointer;
+      color: var(--text);
+      transition: transform .15s, border-color .15s;
+    }
+
+    .module:active {
+      transform: scale(.98);
+    }
+
+    .module:hover {
+      border-color: #9dbbe9;
+    }
+
+    .module-icon {
+      font-size: 25px;
+      margin-bottom: 9px;
+    }
+
+    .module h3 {
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .module p {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .accent-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 17px;
+    }
+
+    .accent-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 5px 0 13px;
+    }
+
+    .accent-options {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .accent-btn {
+      flex: 1;
+      min-width: 120px;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: white;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    .accent-btn.active {
+      border-color: var(--blue);
+      background: var(--light-blue);
+      color: var(--blue);
+      font-weight: bold;
+    }
+
+    .notice {
+      display: none;
+      margin-top: 18px;
+      padding: 14px;
+      border-radius: 12px;
+      background: var(--light-blue);
+      color: var(--navy);
+      font-size: 13px;
+    }
+
+    footer {
+      padding: 20px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    @media (min-width: 650px) {
+      .modules {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .welcome {
+        padding: 35px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container topbar">
+    <div class="brand">
+      <div class="brand-icon">E</div>
+      <div>
+        <h1>English Coach</h1>
+        <p>Learn. Speak. Grow.</p>
+      </div>
+    </div>
+
+    <select class="language-select" id="language"
+      aria-label="Choose explanation language">
+      <option value="Telugu">తెలుగు</option>
+      <option value="Hindi">हिन्दी</option>
+      <option value="Tamil">தமிழ்</option>
+      <option value="Kannada">ಕನ್ನಡ</option>
+      <option value="Malayalam">മലയാളം</option>
+      <option value="English">English</option>
+    </select>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="welcome">
+    <div class="eyebrow">YOUR PERSONAL LEARNING SPACE</div>
+    <h2>Welcome to English Coach! 👋</h2>
+    <p>
+      Build confidence, improve your English and become
+      a better communicator every day.
+    </p>
+    <button class="primary-btn" onclick="showNotice('Your placement test will be available in our next development stage.')">
+      Start Placement Test →
+    </button>
+  </section>
+
+  <h2 class="section-title">My Learning Dashboard</h2>
+
+  <section class="stats">
+    <div class="stat">
+      <strong id="minutes">0</strong>
+      <span>Minutes practised</span>
+    </div>
+    <div class="stat">
+      <strong>0</strong>
+      <span>Lessons completed</span>
+    </div>
+    <div class="stat">
+      <strong>Beginner</strong>
+      <span>Current level</span>
+    </div>
+  </section>
+
+  <h2 class="section-title">Today's Mission</h2>
+
+  <section class="daily">
+    <div class="daily-top">
+      <h3>Daily English Challenge</h3>
+      <span>🎯</span>
+    </div>
+    <p>Start with 30 minutes of English learning today.</p>
+
+    <div class="progress-track">
+      <div class="progress-fill" id="progress"></div>
+    </div>
+
+    <div class="daily-bottom">
+      <span id="progressText">0 of 30 minutes completed</span>
+      <button class="small-btn" onclick="addPractice()">+ 5 min</button>
+    </div>
+  </section>
+
+  <h2 class="section-title">Explore Learning Modules</h2>
+
+  <section class="modules">
+    <button class="module" onclick="showNotice('AI Tutor: Planned for a future development stage.')">
+      <div class="module-icon">🤖</div>
+      <h3>AI English Tutor</h3>
+      <p>Your personal English teacher.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Speaking Room: Microphone practice is coming soon.')">
+      <div class="module-icon">🎙️</div>
+      <h3>Speaking Room</h3>
+      <p>Practise everyday conversations.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Grammar Academy: Lessons are coming soon.')">
+      <div class="module-icon">📚</div>
+      <h3>Grammar Academy</h3>
+      <p>Learn grammar from basic to advanced.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Vocabulary Builder: Daily words are coming soon.')">
+      <div class="module-icon">🔤</div>
+      <h3>Vocabulary Builder</h3>
+      <p>Discover and revise new words.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Dictionary: Definitions and pronunciation are coming soon.')">
+      <div class="module-icon">📖</div>
+      <h3>Smart Dictionary</h3>
+      <p>Meanings, examples and pronunciation.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Language Converter: Translation lessons are coming soon.')">
+      <div class="module-icon">🌐</div>
+      <h3>Language Converter</h3>
+      <p>Turn your language into natural English.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Storytelling Academy: Past, present and future stories are coming soon.')">
+      <div class="module-icon">📕</div>
+      <h3>Storytelling</h3>
+      <p>Tell stories in past, present and future.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Listening Room: Listening exercises are coming soon.')">
+      <div class="module-icon">🎧</div>
+      <h3>Listening Room</h3>
+      <p>Improve listening comprehension.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Pronunciation Academy: Speech practice is coming soon.')">
+      <div class="module-icon">🗣️</div>
+      <h3>Pronunciation</h3>
+      <p>Practise clear English speech.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Accent Academy: American and Indian English practice is coming soon.')">
+      <div class="module-icon">🇺🇸</div>
+      <h3>Accent Academy</h3>
+      <p>Explore American and Indian English.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Email Academy: Real-world email writing is coming soon.')">
+      <div class="module-icon">✉️</div>
+      <h3>Email Writing</h3>
+      <p>Practise professional emails.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Presentation Academy: Public speaking lessons are coming soon.')">
+      <div class="module-icon">📊</div>
+      <h3>Presentations</h3>
+      <p>Speak confidently in front of people.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Role Play: Real-life conversation scenarios are coming soon.')">
+      <div class="module-icon">🎭</div>
+      <h3>Role Play</h3>
+      <p>Practise real-world situations.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Professional English: Workplace lessons are coming soon.')">
+      <div class="module-icon">💼</div>
+      <h3>Professional English</h3>
+      <p>Improve office and business English.</p>
+    </button>
+
+    <button class="module" onclick="showNotice('Progress Tracker: Detailed reports are coming soon.')">
+      <div class="module-icon">📈</div>
+      <h3>Progress Tracker</h3>
+      <p>Follow your learning journey.</p>
+    </button>
+  </section>
+
+  <h2 class="section-title">Choose Your English Style</h2>
+
+  <section class="accent-card">
+    <h3>Accent Practice</h3>
+    <p>Learn both styles. Clear communication matters more than imitating an accent.</p>
+
+    <div class="accent-options">
+      <button class="accent-btn active" id="american"
+        onclick="selectAccent('american')">
+        🇺🇸 American English
+      </button>
+
+      <button class="accent-btn" id="indian"
+        onclick="selectAccent('indian')">
+        🇮🇳 Indian English
+      </button>
+    </div>
+  </section>
+
+  <div class="notice" id="notice" role="status" aria-live="polite"></div>
+
+</main>
+
+<footer>
+  <div class="container">
+    English Coach · Learn. Speak. Grow.<br>
+    Your communication journey starts here.
+  </div>
+</footer>
+
+<script>
+  let practiceMinutes = 0;
+
+  function addPractice() {
+    practiceMinutes += 5;
+
+    document.getElementById("minutes").textContent =
+      practiceMinutes;
+
+    const progress = Math.min(
+      (practiceMinutes / 30) * 100,
+      100
+    );
+
+    document.getElementById("progress").style.width =
+      progress + "%";
+
+    document.getElementById("progressText").textContent =
+      practiceMinutes + " of 30 minutes completed";
+
+    if (practiceMinutes >= 30) {
+      showNotice("Excellent! You completed today's practice target! 🎉");
+    }
+  }
+
+  function showNotice(message) {
+    const notice = document.getElementById("notice");
+    notice.textContent = message;
+    notice.style.display = "block";
+    notice.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+
+  function selectAccent(accent) {
+    document.getElementById("american").classList.toggle(
+      "active", accent === "american"
+    );
+
+    document.getElementById("indian").classList.toggle(
+      "active", accent === "indian"
+    );
+
+    showNotice(
+      accent === "american"
+        ? "American English selected. Lessons will use this preference when available."
+        : "Indian English selected. Lessons will use this preference when available."
+    );
+  }
+</script>
+
+</body>
+</html>

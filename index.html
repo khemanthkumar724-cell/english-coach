@@ -5,276 +5,209 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#172554">
+<meta name="description" content="VocalRise — Learn. Speak. Grow. Improve your English and communication skills.">
 <title>VocalRise | Learn. Speak. Grow.</title>
 
 <style>
 :root {
-  --navy: #172554;
-  --blue: #2563eb;
-  --light: #eff6ff;
-  --ink: #172033;
-  --muted: #64748b;
-  --green: #15803d;
-  --border: #e2e8f0;
-  --white: #fff;
+  --navy:#172554;
+  --blue:#2563eb;
+  --light:#eff6ff;
+  --ink:#172033;
+  --muted:#64748b;
+  --green:#15803d;
+  --border:#e2e8f0;
+  --white:#fff;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing:border-box; }
 
 body {
-  margin: 0;
-  background: #f8fafc;
-  color: var(--ink);
-  font-family: Arial, sans-serif;
-  line-height: 1.55;
+  margin:0;
+  background:#f8fafc;
+  color:var(--ink);
+  font-family:Arial,sans-serif;
+  line-height:1.55;
 }
 
 header {
-  background: linear-gradient(130deg, #172554, #1d4ed8);
-  color: white;
-  padding: 22px 18px;
+  background:linear-gradient(130deg,#172554,#1d4ed8);
+  color:white;
+  padding:25px 18px;
 }
 
 .header-inner {
-  max-width: 1100px;
-  margin: auto;
+  max-width:1100px;
+  margin:auto;
 }
 
 .brand {
-  font-size: 27px;
-  font-weight: 800;
+  font-size:30px;
+  font-weight:800;
 }
 
 .tagline {
-  opacity: .85;
-  font-size: 14px;
+  opacity:.85;
+  font-size:15px;
 }
 
 .header-sub {
-  margin-top: 18px;
-  font-size: 22px;
-  font-weight: 700;
+  margin-top:18px;
+  font-size:23px;
+  font-weight:700;
 }
 
 nav {
-  background: white;
-  border-bottom: 1px solid var(--border);
-  padding: 10px;
-  display: flex;
-  gap: 8px;
-  overflow-x: auto;
-  position: sticky;
-  top: 0;
-  z-index: 5;
+  background:white;
+  border-bottom:1px solid var(--border);
+  padding:10px;
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  position:sticky;
+  top:0;
+  z-index:5;
 }
 
 nav button {
-  white-space: nowrap;
-  border: 1px solid var(--border);
-  background: white;
-  border-radius: 20px;
-  padding: 9px 14px;
-  color: var(--ink);
-  cursor: pointer;
+  white-space:nowrap;
+  border:1px solid var(--border);
+  background:white;
+  border-radius:20px;
+  padding:9px 14px;
+  color:var(--ink);
+  cursor:pointer;
 }
 
 nav button.active {
-  background: var(--navy);
-  color: white;
+  background:var(--navy);
+  color:white;
 }
 
 main {
-  max-width: 1100px;
-  margin: auto;
-  padding: 20px 15px 45px;
+  max-width:1100px;
+  margin:auto;
+  padding:22px 15px 45px;
+  min-height:55vh;
 }
 
-h1 {
-  font-size: 25px;
-  margin: 0 0 8px;
-}
-
-h2 {
-  font-size: 20px;
-  margin: 0 0 12px;
-}
-
-h3 {
-  font-size: 16px;
-  margin: 0 0 7px;
-}
-
-p {
-  margin: 7px 0;
-}
+h1 { font-size:25px; margin:0 0 8px; }
+h2 { font-size:20px; margin:0 0 12px; }
+h3 { font-size:16px; margin:0 0 7px; }
+p { margin:7px 0; }
 
 .muted {
-  color: var(--muted);
-  font-size: 13px;
+  color:var(--muted);
+  font-size:13px;
 }
 
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 13px;
-  margin: 15px 0;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:13px;
+  margin:15px 0;
 }
 
 .card {
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 15px;
-  padding: 17px;
-  box-shadow: 0 2px 8px #0f172a08;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:17px;
+  margin:12px 0;
+  box-shadow:0 2px 8px #0f172a08;
 }
 
 .module {
-  cursor: pointer;
-  transition: .15s;
+  cursor:pointer;
+  transition:.15s;
 }
 
 .module:hover {
-  border-color: #93c5fd;
-  transform: translateY(-2px);
+  border-color:#93c5fd;
+  transform:translateY(-2px);
 }
 
-.emoji {
-  font-size: 25px;
-  margin-bottom: 8px;
-}
+.emoji { font-size:25px; margin-bottom:8px; }
 
-.stat {
-  font-size: 25px;
-  font-weight: 800;
-  color: var(--blue);
-}
-
-button,
-.btn {
-  background: var(--blue);
-  color: white;
-  border: 0;
-  border-radius: 9px;
-  padding: 10px 14px;
-  font-weight: 600;
-  cursor: pointer;
-  margin: 4px 3px 4px 0;
+button,.btn {
+  background:var(--blue);
+  color:white;
+  border:0;
+  border-radius:9px;
+  padding:10px 14px;
+  font-weight:600;
+  cursor:pointer;
+  margin:4px 3px 4px 0;
 }
 
 button.secondary {
-  background: #e2e8f0;
-  color: #172033;
+  background:#e2e8f0;
+  color:var(--ink);
 }
 
-button.green {
-  background: var(--green);
-}
+button.green { background:var(--green); }
+button.danger { background:#b91c1c; }
 
-button.danger {
-  background: #b91c1c;
-}
-
-input,
-select,
-textarea {
-  width: 100%;
-  padding: 11px;
-  border: 1px solid #cbd5e1;
-  border-radius: 9px;
-  margin: 5px 0 12px;
-  background: white;
-  font: inherit;
+input,select,textarea {
+  width:100%;
+  padding:11px;
+  border:1px solid #cbd5e1;
+  border-radius:9px;
+  margin:5px 0 12px;
+  background:white;
+  font:inherit;
 }
 
 textarea {
-  min-height: 95px;
-  resize: vertical;
+  min-height:95px;
+  resize:vertical;
 }
 
-label {
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.progress {
-  height: 10px;
-  background: #e2e8f0;
-  border-radius: 20px;
-  overflow: hidden;
-  margin: 8px 0;
-}
-
-.progress span {
-  display: block;
-  height: 100%;
-  background: #2563eb;
-  width: 0;
-}
-
-.question {
-  border: 1px solid var(--border);
-  padding: 13px;
-  border-radius: 10px;
-  margin: 12px 0;
-  background: white;
-}
+label { font-size:14px; font-weight:600; }
 
 .option {
-  display: block;
-  font-weight: 400;
-  margin: 8px 0;
+  display:block;
+  font-weight:400;
+  margin:8px 0;
 }
 
 .option input {
-  width: auto;
-  margin: 0 7px 0 0;
+  width:auto;
+  margin-right:7px;
 }
 
 .notice {
-  background: #eff6ff;
-  border-left: 4px solid #2563eb;
-  padding: 12px;
-  border-radius: 8px;
-  margin: 12px 0;
+  background:#eff6ff;
+  border-left:4px solid var(--blue);
+  padding:12px;
+  border-radius:8px;
+  margin:12px 0;
 }
 
-.result {
-  font-size: 18px;
-  font-weight: 700;
-  margin-top: 12px;
-}
-
-.hidden {
-  display: none !important;
+.stat {
+  font-size:25px;
+  font-weight:800;
+  color:var(--blue);
 }
 
 footer {
-  text-align: center;
-  padding: 24px;
-  color: var(--muted);
-  font-size: 13px;
+  text-align:center;
+  padding:24px;
+  color:var(--muted);
+  font-size:13px;
 }
 
-a {
-  color: var(--blue);
+@media(min-width:700px) {
+  main { padding-top:28px; }
+  .header-sub { font-size:27px; }
 }
 
-hr {
-  border: 0;
-  border-top: 1px solid var(--border);
-  margin: 17px 0;
-}
-
-@media (min-width: 700px) {
-  main {
-    padding-top: 28px;
-  }
-
-  .header-sub {
-    font-size: 27px;
-  }
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline:3px solid #93c5fd;
+  outline-offset:2px;
 }
 </style>
 </head>
@@ -292,9 +225,11 @@ hr {
   </div>
 </header>
 
-<nav id="nav"></nav>
+<nav id="nav" aria-label="Learning navigation"></nav>
 
-<main id="app"></main>
+<main id="app" aria-live="polite">
+  <p>Loading VocalRise...</p>
+</main>
 
 <footer>
   VocalRise · Learn. Speak. Grow.
@@ -302,647 +237,7 @@ hr {
   Your learning journey, one day at a time.
 </footer>
 
-<!-- PART 2 WILL CONTINUE INSIDE THIS SCRIPT -->
-<script>
-
-const LANGS = [
-  "English", "Telugu", "Hindi",
-  "Tamil", "Kannada", "Malayalam"
-];
-
-const modules = [
-  ["grammar","📚","Grammar Academy","Learn grammar from basics to advanced."],
-  ["vocabulary","🧠","Vocabulary Builder","Build useful words and expressions."],
-  ["dictionary","📖","Dictionary","Explore meanings and examples."],
-  ["converter","🌐","Language Converter","Practise expressing ideas in English."],
-  ["speaking","🎙️","Speaking Room","Practise speaking with prompts."],
-  ["listening","🎧","Listening Room","Train your listening comprehension."],
-  ["pronunciation","🗣️","Pronunciation","Practise clear English pronunciation."],
-  ["accent","🇺🇸","Accent Academy","Explore American and Indian English."],
-  ["story","✍️","Storytelling","Learn to tell stories in English."],
-  ["sentence","✨","Sentence Improver","Improve everyday sentences."],
-  ["email","✉️","Email Writing","Write professional emails."],
-  ["presentation","📊","Presentation Academy","Build presentation skills."],
-  ["roleplay","🎭","Role Play","Practise real-life conversations."],
-  ["professional","💼","Professional English","Communicate confidently at work."],
-  ["tax","🧾","US Tax English","Practise tax and accounting vocabulary."],
-  ["mistakes","📝","Mistake Notebook","Save and review mistakes."],
-  ["revision","🔁","Revision Room","Review what you have learned."],
-  ["progress","📈","Progress Tracker","Track your learning journey."]
-];
-
-const vocab = [
- ["Accurate","Correct and free from mistakes.","Please provide accurate information.","Exact"],
- ["Clarify","Make something easier to understand.","Could you clarify this point?","Explain"],
- ["Deadline","The latest time something must be completed.","We must meet the deadline.","Due date"],
- ["Efficient","Working well without wasting time.","This is an efficient process.","Productive"],
- ["Evaluate","Judge or assess something.","We need to evaluate the results.","Assess"],
- ["Maintain","Keep something at the same level or condition.","Maintain a daily study routine.","Preserve"],
- ["Reliable","Able to be trusted.","We need reliable information.","Dependable"],
- ["Significant","Important or meaningful.","There is a significant difference.","Important"],
- ["Implement","Put a plan into action.","We will implement the new process.","Apply"],
- ["Clarification","An explanation that makes something clear.","Thank you for the clarification.","Explanation"],
- ["Comprehensive","Including all important details.","Please prepare a comprehensive report.","Complete"],
- ["Compliance","Following rules or requirements.","Tax compliance is important.","Adherence"]
-];
-
-const lessons = {
- grammar: [
-  ["Parts of Speech","Nouns name people, places, things or ideas. Verbs show actions or states. Adjectives describe nouns. Adverbs describe verbs, adjectives or other adverbs."],
-  ["Present Simple","Use the base verb for I/you/we/they. Add s or es for he/she/it. Example: She works every day."],
-  ["Present Continuous","Use am/is/are + verb-ing for an action happening now. Example: I am learning English."],
-  ["Present Perfect","Use have/has + past participle. Example: I have completed the task."],
-  ["Past Simple","Use the past form for a completed past action. Example: I attended the meeting yesterday."],
-  ["Past Continuous","Use was/were + verb-ing for an ongoing past action. Example: I was studying at 8 PM."],
-  ["Future Forms","Use will + base verb or be going to + base verb. Example: I will call you tomorrow."],
-  ["Articles","Use a/an for a nonspecific singular countable noun and the for a specific noun."],
-  ["Prepositions","Examples: in the office, on Monday, at 9 AM."],
-  ["Subject-Verb Agreement","The employee works. The employees work."],
-  ["Active and Passive Voice","Active: The team prepared the report. Passive: The report was prepared by the team."],
-  ["Direct and Indirect Speech","Direct: She said, 'I am busy.' Indirect: She said that she was busy."]
- ],
- tax: [
-  ["Taxpayer","A person or entity responsible for tax obligations."],
-  ["Deduction","An amount that may reduce taxable income when permitted by tax law."],
-  ["Taxable Income","Income used to calculate tax after applicable adjustments and deductions."],
-  ["Filing Status","A category used to determine applicable tax rules and rates for an individual."],
-  ["Partnership","A business entity generally treated as a pass-through for US federal income tax purposes."],
-  ["Form 1065","The US Return of Partnership Income, generally filed by partnerships."],
-  ["Schedule K-1","A schedule reporting a partner's share of relevant partnership tax items."],
-  ["Basis","A tax measurement used in determining gain, loss and other tax consequences."],
-  ["Allocation","The assignment of income, deductions, credits or other items to partners."],
-  ["Reconciliation","Comparing records and explaining differences."]
- ],
- professional: [
-  ["Polite Requests","Could you please review this when you have a moment?"],
-  ["Giving Updates","I have completed the initial review and am working on the remaining items."],
-  ["Asking Questions","Could you help me understand the requirement?"],
-  ["Following Up","I am following up on the information requested below."],
-  ["Explaining Delays","The task is taking longer than expected because additional review is required."]
- ]
-};
-
-const questions = [
- ["Choose the correct sentence.",["She go to work every day.","She goes to work every day.","She going to work every day."],1],
- ["I ___ studying English now.",["am","is","are"],0],
- ["They have lived here ___ 2020.",["for","since","from"],1],
- ["He is interested ___ learning.",["on","at","in"],2],
- ["Choose the correct past tense.",["I see him yesterday.","I saw him yesterday.","I seen him yesterday."],1],
- ["If I had time, I ___ travel.",["will","would","am"],1],
- ["The report ___ by the manager.",["was prepared","prepared","is prepare"],0],
- ["She said that she ___ busy.",["is","was","be"],1],
- ["Neither of the answers ___ correct.",["are","were","is"],2],
- ["I look forward to ___ from you.",["hear","hearing","heard"],1]
-];
-
-const prompts = [
- "Introduce yourself and describe your daily routine.",
- "Talk about a goal you want to achieve this year.",
- "Describe a challenge you solved.",
- "Explain something you learned recently.",
- "Describe your work responsibilities.",
- "Talk about a person who inspires you."
-];
-
-const roleplays = [
- ["Manager","Your manager asks for an update on a pending task. Explain the status and next steps."],
- ["Colleague","A colleague needs help understanding a process. Explain it politely."],
- ["Client","A client asks why additional information is required. Explain clearly and professionally."],
- ["Interview","The interviewer asks: Tell me about yourself and your strengths."],
- ["Everyday","You meet someone new. Introduce yourself and continue a friendly conversation."]
-];
-
-let data = JSON.parse(
- localStorage.getItem("vocalrise_data") || "{}"
-);
-
-data.minutes = data.minutes || 0;
-data.words = data.words || [];
-data.mistakes = data.mistakes || [];
-data.completed = data.completed || [];
-data.language = data.language || "English";
-data.accent = data.accent || "American English";
-
-let current = "home";
-
-function save() {
-  localStorage.setItem("vocalrise_data", JSON.stringify(data));
-}
-
-function el(id) {
-  return document.getElementById(id);
-}
-
-function safe(s) {
-  return String(s).replace(/[&<>"']/g, c => ({
-    "&":"&amp;", "<":"&lt;", ">":"&gt;",
-    '"':"&quot;", "'":"&#39;"
-  }[c]));
-}
-
-function nav() {
-  const items = [["home","🏠 Home"], ...modules.map(m => [m[0],m[2]])];
-
-  el("nav").innerHTML = items.map(x =>
-    `<button class="${current===x[0]?"active":""}"
-    onclick="go('${x[0]}')">${x[1]}</button>`
-  ).join("");
-}
-
-function go(id) {
-  current = id;
-  nav();
-  render();
-}
-
-function heading(title,desc="") {
-  return `<h1>${title}</h1>${desc?`<p class="muted">${desc}</p>`:""}`;
-}
-
-function card(title,body) {
-  return `<section class="card"><h3>${title}</h3>${body}</section>`;
-}
-
-function render() {
-  let html = "";
-
-  if(current === "home") {
-    html = heading("Welcome to VocalRise 👋",
-      "Your English learning journey starts here.");
-
-    html += `<div class="grid">
-      ${card("📅 Practice time",`
-        <div class="stat">${data.minutes} min</div>
-        <button onclick="addTime(5)">+5 minutes</button>
-        <button class="secondary" onclick="addTime(15)">+15 minutes</button>
-      `)}
-      ${card("📚 Saved words",`
-        <div class="stat">${data.words.length}</div>
-        <button onclick="go('vocabulary')">Study words</button>
-      `)}
-      ${card("📝 Saved mistakes",`
-        <div class="stat">${data.mistakes.length}</div>
-        <button onclick="go('mistakes')">Review mistakes</button>
-      `)}
-      ${card("🏆 Completed lessons",`
-        <div class="stat">${data.completed.length}</div>
-        <button onclick="go('progress')">View progress</button>
-      `)}
-    </div>`;
-
-    html += `<div class="notice">
-      <b>Today's reminder:</b>
-      Speak a little English every day.
-      Mistakes are part of learning.
-      Focus on improvement, not perfection.
-    </div>`;
-
-    html += `<div class="grid">
-      ${modules.map(m => `
-        <div class="card module" onclick="go('${m[0]}')">
-          <div class="emoji">${m[1]}</div>
-          <h3>${m[2]}</h3>
-          <p class="muted">${m[3]}</p>
-        </div>
-      `).join("")}
-    </div>`;
-
-    html += card("⚙️ Learning preferences",`
-      <label>Explanation language</label>
-      <select onchange="data.language=this.value;save()">
-        ${LANGS.map(l=>`<option ${data.language===l?"selected":""}>${l}</option>`).join("")}
-      </select>
-      <label>Pronunciation preference</label>
-      <select onchange="data.accent=this.value;save()">
-        <option ${data.accent==="American English"?"selected":""}>American English</option>
-        <option ${data.accent==="Indian English"?"selected":""}>Indian English</option>
-      </select>
-    `);
-  }
-
-  else if(current === "grammar") {
-    html = heading("Grammar Academy","Learn the foundations of English grammar.");
-    html += `<div class="grid">${lessons.grammar.map(x =>
-      card(x[0],`${x[1]}
-      <button onclick="complete('Grammar: ${safe(x[0])}')">Mark completed</button>`)
-    ).join("")}</div>`;
-
-    html += card("Quick grammar practice",`
-      <p>Choose the correct sentence:</p>
-      <button class="secondary" onclick="answer(false)">He go to work.</button>
-      <button class="secondary" onclick="answer(true)">He goes to work.</button>
-      <button class="secondary" onclick="answer(false)">He going to work.</button>
-      <p id="feedback"></p>
-    `);
-  }
-
-  else if(current === "vocabulary") {
-    html = heading("Vocabulary Builder","Learn useful words and save them.");
-    html += `<div class="grid">${vocab.map((v,i) =>
-      card(v[0],`
-        <p>${v[1]}</p>
-        <p><b>Example:</b> ${v[2]}</p>
-        <p class="muted">Similar word: ${v[3]}</p>
-        <button onclick="saveWord(${i})">
-          ${data.words.includes(i)?"Saved ✓":"Save word"}
-        </button>
-      `)
-    ).join("")}</div>`;
-  }
-
-  else if(current === "dictionary") {
-    html = heading("Dictionary","Search the built-in vocabulary.");
-    html += `<input id="dictq" placeholder="Type a word..." oninput="dictionarySearch()">
-    <div id="dictresults"></div>`;
-  }
-
-  else if(current === "converter") {
-    html = heading("Language Converter","Practise expressing your ideas in English.");
-    html += card("Your sentence",`
-      <label>Choose your language</label>
-      <select id="fromlang">
-        ${LANGS.map(l=>`<option>${l}</option>`).join("")}
-      </select>
-      <textarea id="sourceText" placeholder="Type your sentence here..."></textarea>
-      <button onclick="convert()">Show English practice guide</button>
-      <div id="convertResult"></div>
-      <p class="muted">This offline version provides sentence-building guidance, not automatic translation.</p>
-    `);
-  }
-
-  else if(current === "speaking") {
-    html = heading("Speaking Room","Choose a topic and speak aloud.");
-    html += card("Speaking challenge",`
-      <p id="speakprompt">${prompts[0]}</p>
-      <button onclick="newPrompt()">New topic</button>
-      <button class="green" onclick="speakPrompt()">🔊 Listen</button>
-      <textarea id="speakingNotes" placeholder="Write a few points about your speaking practice..."></textarea>
-      <button onclick="saveNotes('speakingNotes','Speaking')">Save practice</button>
-    `);
-  }
-
-  else if(current === "listening") {
-    html = heading("Listening Room","Listen and check your understanding.");
-    html += card("Listening passage",`
-      <p id="passage">
-        Good communication requires preparation and practice.
-        When we listen carefully, we understand other people better.
-        When we speak clearly, we share our ideas with confidence.
-        Daily practice creates meaningful progress.
-      </p>
-      <button onclick="readPassage()">🔊 Play passage</button>
-      <hr>
-      <p>What does good communication require?</p>
-      <button class="secondary" onclick="listenAnswer(false)">Luck</button>
-      <button class="secondary" onclick="listenAnswer(true)">Preparation and practice</button>
-      <p id="listenfeedback"></p>
-    `);
-  }
-
-  else if(current === "pronunciation" || current === "accent") {
-    html = heading("Pronunciation and Accent Academy","Practise clear speech.");
-    html += card("Accent preference",`
-      <select onchange="data.accent=this.value;save()">
-        <option>American English</option>
-        <option>Indian English</option>
-      </select>
-      <p>Practise: Comfortable, Professional, Particularly, Opportunity, Responsibility.</p>
-      <button onclick="say('Comfortable. Professional. Particularly. Opportunity. Responsibility.')">🔊 Listen</button>
-      <button onclick="startSpeech()">🎙️ Start speech recognition</button>
-      <p id="speechResult"></p>
-    `);
-  }
-
-  else if(current === "story") {
-    html = heading("Storytelling Academy","Build stories using three simple stages.");
-    html += card("Story structure",`
-      <p><b>Beginning:</b> Introduce the situation.</p>
-      <p><b>Middle:</b> Explain the important events.</p>
-      <p><b>Ending:</b> Share the result and what you learned.</p>
-      <textarea id="storyText" placeholder="Write your story..."></textarea>
-      <button onclick="saveNotes('storyText','Storytelling')">Save story</button>
-    `);
-  }
-
-  else if(current === "sentence") {
-    html = heading("Sentence Improver","Practise making sentences clearer.");
-    html += card("Improve your sentence",`
-      <p><b>Basic:</b> I want to know about this.</p>
-      <p><b>Professional:</b> Could you please provide more information about this?</p>
-      <textarea id="sentenceInput" placeholder="Type your sentence..."></textarea>
-      <button onclick="improve()">Review sentence</button>
-      <div id="improveResult"></div>
-    `);
-  }
-
-  else if(current === "email") {
-    html = heading("Email Writing Academy","Practise professional emails.");
-    html += card("Email template",`
-      <label>Subject</label>
-      <input id="emailSubject" placeholder="Email subject">
-      <label>Message</label>
-      <textarea id="emailBody" placeholder="Dear [Name],
-
-I hope you are doing well.
-
-I am writing to...
-
-Thank you.
-Best regards,
-[Your Name]"></textarea>
-      <button onclick="emailPreview()">Preview email</button>
-      <div id="emailPreview"></div>
-    `);
-  }
-
-  else if(current === "presentation") {
-    html = heading("Presentation Academy","Organise your ideas.");
-    html += card("Presentation framework",`
-      <p><b>Opening:</b> Introduce your topic.</p>
-      <p><b>Agenda:</b> Explain the main points.</p>
-      <p><b>Main content:</b> Explain one idea at a time.</p>
-      <p><b>Conclusion:</b> Summarise your message.</p>
-      <textarea id="presentationNotes" placeholder="Prepare your presentation..."></textarea>
-      <button onclick="saveNotes('presentationNotes','Presentation')">Save practice</button>
-    `);
-  }
-
-  else if(current === "roleplay") {
-    html = heading("Role Play","Practise real-life conversations.");
-    html += `<div class="grid">${roleplays.map((r,i) =>
-      card(r[0],`
-        <p>${r[1]}</p>
-        <button onclick="rolePrompt(${i})">Practise</button>
-      `)
-    ).join("")}</div>
-    <div id="roleResult"></div>`;
-  }
-
-  else if(current === "professional") {
-    html = heading("Professional English","Improve your workplace communication.");
-    html += `<div class="grid">${lessons.professional.map(x =>
-      card(x[0],`
-        <p>${x[1]}</p>
-        <button onclick="say('${safe(x[1])}')">🔊 Listen</button>
-      `)
-    ).join("")}</div>`;
-  }
-
-  else if(current === "tax") {
-    html = heading("US Tax English","Learn professional tax vocabulary.");
-    html += `<div class="grid">${lessons.tax.map(x =>
-      card(x[0],`
-        <p>${x[1]}</p>
-        <button onclick="say('${safe(x[0]+'. '+x[1])}')">🔊 Listen</button>
-        <button onclick="complete('Tax: ${safe(x[0])}')">Mark completed</button>
-      `)
-    ).join("")}</div>`;
-    html += `<div class="notice">
-      Verify current tax rules against authoritative IRS guidance and approved work resources.
-      Never enter confidential client information into this personal app.
-    </div>`;
-  }
-
-  else if(current === "mistakes") {
-    html = heading("Mistake Notebook","Save mistakes and corrections.");
-    html += card("Add a mistake",`
-      <label>Incorrect sentence</label>
-      <textarea id="wrongText"></textarea>
-      <label>Correct sentence</label>
-      <textarea id="rightText"></textarea>
-      <button onclick="addMistake()">Save mistake</button>
-    `);
-    html += data.mistakes.map((m,i) =>
-      card("Saved mistake "+(i+1),`
-        <p><b>Before:</b> ${safe(m.w)}</p>
-        <p><b>Correction:</b> ${safe(m.r)}</p>
-        <button class="danger" onclick="deleteMistake(${i})">Delete</button>
-      `)
-    ).join("");
-  }
-
-  else if(current === "revision") {
-    html = heading("Revision Room","Review your saved vocabulary and mistakes.");
-    html += card("Saved vocabulary",
-      data.words.length
-        ? vocab.filter((v,i)=>data.words.includes(i)).map(v=>`<p><b>${v[0]}</b> — ${v[1]}</p>`).join("")
-        : "No words saved yet."
-    );
-    html += card("Saved mistakes",
-      data.mistakes.length
-        ? data.mistakes.map(m=>`<p>${safe(m.w)} → ${safe(m.r)}</p>`).join("")
-        : "No mistakes saved yet."
-    );
-  }
-
-  else if(current === "progress") {
-    html = heading("Progress Tracker","Your learning progress on this device.");
-    html += `<div class="grid">
-      ${card("Practice time",`<div class="stat">${data.minutes} min</div>`)}
-      ${card("Saved words",`<div class="stat">${data.words.length}</div>`)}
-      ${card("Completed lessons",`<div class="stat">${data.completed.length}</div>`)}
-      ${card("Saved mistakes",`<div class="stat">${data.mistakes.length}</div>`)}
-    </div>`;
-    html += card("Progress actions",`
-      <p>Daily practice target: 30 minutes.</p>
-      <button onclick="exportData()">Export my progress</button>
-      <button class="danger" onclick="resetData()">Reset progress</button>
-    `);
-  }
-
-  el("app").innerHTML = html;
-}
-
-function addTime(n) {
-  data.minutes += n;
-  save();
-  render();
-}
-
-function complete(name) {
-  if(!data.completed.includes(name)) data.completed.push(name);
-  save();
-  render();
-}
-
-function saveWord(i) {
-  if(!data.words.includes(i)) data.words.push(i);
-  save();
-  render();
-}
-
-function dictionarySearch() {
-  let q = el("dictq").value.toLowerCase();
-  el("dictresults").innerHTML =
-    vocab.filter(v =>
-      v[0].toLowerCase().includes(q) ||
-      v[1].toLowerCase().includes(q)
-    ).map(v =>
-      `<div class="card"><b>${v[0]}</b><p>${v[1]}</p><p>Example: ${v[2]}</p></div>`
-    ).join("") || "No matching word found.";
-}
-
-function answer(ok) {
-  el("feedback").textContent = ok
-    ? "Correct! Well done."
-    : "Try again. Remember: he/she/it takes 'goes'.";
-}
-
-function convert() {
-  let t = el("sourceText").value.trim();
-  el("convertResult").innerHTML = t
-    ? `<div class="notice">Your original thought: ${safe(t)}<br><br>Now rewrite it in English. Try starting with "I would like to say that..."</div>`
-    : "Please enter a sentence first.";
-}
-
-function say(t) {
-  if(!("speechSynthesis" in window)) {
-    alert("Text-to-speech is not supported.");
-    return;
-  }
-  speechSynthesis.cancel();
-  let u = new SpeechSynthesisUtterance(t);
-  u.lang = data.accent === "American English" ? "en-US" : "en-IN";
-  speechSynthesis.speak(u);
-}
-
-function speakPrompt() {
-  say(el("speakprompt").textContent);
-}
-
-function newPrompt() {
-  el("speakprompt").textContent =
-    prompts[Math.floor(Math.random()*prompts.length)];
-}
-
-function readPassage() {
-  say(el("passage").textContent);
-}
-
-function listenAnswer(ok) {
-  el("listenfeedback").textContent = ok
-    ? "Correct! Good listening."
-    : "Listen to the passage again.";
-}
-
-function startSpeech() {
-  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if(!SR) {
-    el("speechResult").textContent =
-      "Speech recognition is not supported in this browser.";
-    return;
-  }
-  const r = new SR();
-  r.lang = data.accent === "American English" ? "en-US" : "en-IN";
-  r.onresult = e => {
-    el("speechResult").textContent =
-      "Recognised: " + e.results[0][0].transcript;
-  };
-  r.onerror = () => {
-    el("speechResult").textContent =
-      "Microphone or speech recognition error. Check permissions.";
-  };
-  r.start();
-}
-
-function saveNotes(id,type) {
-  let t = el(id).value.trim();
-  if(!t) {
-    alert("Write your practice notes first.");
-    return;
-  }
-  data.completed.push(type+" practice");
-  save();
-  alert("Practice saved!");
-}
-
-function improve() {
-  let t = el("sentenceInput").value.trim();
-  if(!t) {
-    el("improveResult").textContent = "Enter a sentence first.";
-    return;
-  }
-  let result = t.replace(/\bwanna\b/gi,"want to")
-                .replace(/\bgonna\b/gi,"going to")
-                .replace(/\bgimme\b/gi,"give me");
-  el("improveResult").innerHTML =
-    `<div class="notice"><b>Suggested review:</b><br>${safe(result)}
-    <p class="muted">Basic offline suggestion, not full AI correction.</p></div>`;
-}
-
-function emailPreview() {
-  el("emailPreview").innerHTML =
-    `<div class="notice"><b>${safe(el("emailSubject").value)}</b>
-    <hr>${safe(el("emailBody").value).replace(/\n/g,"<br>")}</div>`;
-}
-
-function rolePrompt(i) {
-  let r = roleplays[i];
-  el("roleResult").innerHTML = card("Your scenario",`
-    <p>${r[1]}</p>
-    <textarea id="roleAnswer" placeholder="Write what you would say..."></textarea>
-    <button onclick="saveRole()">Save response</button>
-  `);
-}
-
-function saveRole() {
-  let t = el("roleAnswer").value.trim();
-  if(t) {
-    data.completed.push("Role play response");
-    save();
-    alert("Response saved!");
-  }
-}
-
-function addMistake() {
-  let w = el("wrongText").value.trim();
-  let r = el("rightText").value.trim();
-  if(!w || !r) {
-    alert("Enter both the mistake and correction.");
-    return;
-  }
-  data.mistakes.push({w,r});
-  save();
-  render();
-}
-
-function deleteMistake(i) {
-  data.mistakes.splice(i,1);
-  save();
-  render();
-}
-
-function exportData() {
-  let blob = new Blob(
-    [JSON.stringify(data,null,2)],
-    {type:"application/json"}
-  );
-  let url = URL.createObjectURL(blob);
-  let a = document.createElement("a");
-  a.href = url;
-  a.download = "vocalrise-progress.json";
-  a.click();
-  URL.revokeObjectURL(url);
-}
-
-function resetData() {
-  if(confirm("Reset all VocalRise progress on this device?")) {
-    localStorage.removeItem("vocalrise_data");
-    data = {
-      minutes:0,
-      words:[],
-      mistakes:[],
-      completed:[],
-      language:"English",
-      accent:"American English"
-    };
-    render();
-  }
-}
-
-/* Start VocalRise */
-nav();
-render();
 <script src="app.js" defer></script>
+
 </body>
 </html>
